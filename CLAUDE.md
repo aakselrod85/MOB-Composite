@@ -10,6 +10,7 @@ This is a monorepo of 4 git submodules. Each subdirectory is an independent git 
 | `Whatnot-Frontend/` | Next.js 14 (TypeScript) | Admin web UI |
 | `WhatNot-Username-Parser/` | JavaScript (Tampermonkey) | Browser userscript for Whatnot platform |
 | `No-Mod-Livestream/` | Markdown only | Design docs and feature specs — no code |
+| `mobwebapp/` | Go (`backend/`) + Next.js 15 (`web/`) | MOB AIO: inventory and operations app. Separate product from the Whatnot stack above, with its own database; see `mobwebapp/CLAUDE.md` |
 
 ## Data Flow
 
